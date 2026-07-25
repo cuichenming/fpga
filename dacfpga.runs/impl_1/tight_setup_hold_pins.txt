@@ -1,0 +1,13 @@
++====================+===================+=========================================+
+| Launch Setup Clock | Launch Hold Clock | Pin                                     |
++====================+===================+=========================================+
+| clk_dac_mmcm       | clk_dac_mmcm      | u_multi_waveform/sample1_pipe_reg[13]/D |
+| clk_dac_mmcm       | clk_dac_mmcm      | u_multi_waveform/sample2_pipe_reg[14]/D |
+| clk_dac_mmcm       | clk_dac_mmcm      | u_multi_waveform/sample1_pipe_reg[14]/D |
+| clk_dac_mmcm       | clk_dac_mmcm      | u_multi_waveform/sample1_pipe_reg[10]/D |
+| clk_dac_mmcm       | clk_dac_mmcm      | u_multi_waveform/sample0_pipe_reg[12]/D |
+| clk_dac_mmcm       | clk_dac_mmcm      | u_multi_waveform/sample1_pipe_reg[6]/D  |
+| clk_dac_mmcm       | clk_dac_mmcm      | u_multi_waveform/sample1_pipe_reg[11]/D |
+| clk_dac_mmcm       | clk_dac_mmcm      | u_multi_waveform/sample1_pipe_reg[12]/D |
+| clk_dac_mmcm       | clk_dac_mmcm      | u_multi_waveform/sample2_pipe_reg[9]/D  |
++--------------------+-------------------+-----------------------------------------+
